@@ -4,6 +4,22 @@
 
 **[下载最新版 / Downloads](https://github.com/easonyip2008/live-captions/releases)**
 
+## 实机演示 / Live demo
+
+以下为 macOS 2.4.2 实际运行截图：播放一段原创英语学习示例，由本机语音识别生成英文字幕，并通过本地翻译生成简体中文。未使用任何云端 AI API。
+
+*Actual macOS screenshots: local English speech recognition and Simplified Chinese translation of a synthetic speech sample.*
+
+### 英中双语实时字幕 · Bilingual live captions
+
+![macOS 实时识别英文语音并显示中文译文](docs/demo/mac-live-bilingual.png)
+
+### 电影字幕式迷你窗口 · Mini caption window
+
+![macOS 迷你双语字幕浮窗](docs/demo/mac-mini.png)
+
+演示仅代表该次 macOS 测试的实际结果，Windows 预览版仍以发布说明中的测试范围为准。
+
 ## 下载与兼容性
 
 | 系统 | 版本 | 状态 |
